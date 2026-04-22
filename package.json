@@ -1,0 +1,14 @@
+{
+  "name": "preproyecto",
+  "version": "1.0.0",
+  "description": "Pre-entrega TechLab - Gestión de productos con FakeStore API",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Marcela Arroyo",
+  "license": "ISC"
+}

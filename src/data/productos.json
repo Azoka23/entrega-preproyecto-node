@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "type": "grano",
+    "name": "Café Etiopía Yirgacheffe",
+    "price": 12.99,
+    "description": "Granos 100% Arábica con notas cítricas y florales. Tostado medio. Ideal para filtrado.",
+    "stock": 0,
+    "image": "cafe1.jpg"
+  },
+  {
+    "id": "2",
+    "type": "molido",
+    "name": "Blend de la Casa Oscuro",
+    "price": 9.5,
+    "description": "Una mezcla robusta con cuerpo completo y notas de chocolate amargo. Molido fino.",
+    "stock": 25,
+    "image": "cafe2.jpg"
+  },
+  {
+    "id": "3",
+    "type": "capsulas",
+    "name": "Cápsulas Colombia Supremo",
+    "price": 5.99,
+    "description": "Cápsulas de intensidad media-alta, sabor a nuez y caramelo. Compatible con la mayoría de máquinas.",
+    "stock": 40,
+    "image": "cafe3.jpg"
+  },
+  {
+    "id": "1776276294975",
+    "type": "molido",
+    "name": "Café de Especialidad Brasil",
+    "price": 15.5,
+    "description": "Notas de caramelo y chocolate. Tostado artesanal.",
+    "stock": 10,
+    "image": "default.jpg"
+  }
+]
